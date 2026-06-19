@@ -25,7 +25,7 @@ A RESTful API for managing a library, built with Django and Django REST Framewor
 
 1. **Clone the repository**
     ```bash
-    git clone https://github.com/jahidul17/library-management.git
+    git clone https://github.com/thezahidul/library-management.git
     cd library-management
     ```
 
